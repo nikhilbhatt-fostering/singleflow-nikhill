@@ -1,0 +1,586 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.1 (Python 3.12.3 on linux)" generated="2026-01-15T17:51:05.937014" rpa="false" schemaversion="5">
+<suite id="s1" name="01 Bulk Acc Registration" source="/home/Phoenix/Downloads/singleFlow/helperFunctions/01_Bulk_Acc_Registration.robot">
+<test id="s1-t1" name="Create Account" line="5">
+<kw name="Login" owner="Registration">
+<kw name="Generate Unique Email" owner="Registration">
+<kw name="Get Current Date" owner="DateTime">
+<msg time="2026-01-15T17:51:06.453399" level="INFO">${current_date} = 1501</msg>
+<var>${current_date}</var>
+<arg>result_format=%d%m</arg>
+<doc>Returns current local or UTC time with an optional increment.</doc>
+<status status="PASS" start="2026-01-15T17:51:06.452852" elapsed="0.000641"/>
+</kw>
+<kw name="Get Current Date" owner="DateTime">
+<msg time="2026-01-15T17:51:06.454279" level="INFO">${current_time} = 175106</msg>
+<var>${current_time}</var>
+<arg>result_format=%H%M%S</arg>
+<doc>Returns current local or UTC time with an optional increment.</doc>
+<status status="PASS" start="2026-01-15T17:51:06.453818" elapsed="0.000527"/>
+</kw>
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2026-01-15T17:51:06.455626" level="INFO">${email} = soaptest1501175106@knatesting.com</msg>
+<var>${email}</var>
+<arg>soaptest${current_date}${current_time}@knatesting.com</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="PASS" start="2026-01-15T17:51:06.454614" elapsed="0.001073"/>
+</kw>
+<kw name="Set Global Variable" owner="BuiltIn">
+<msg time="2026-01-15T17:51:06.457350" level="INFO">${id} = soaptest1501175106@knatesting.com</msg>
+<arg>${id}</arg>
+<arg>${email}</arg>
+<doc>Makes a variable available globally in all tests and suites.</doc>
+<status status="PASS" start="2026-01-15T17:51:06.455931" elapsed="0.001545"/>
+</kw>
+<return>
+<value>${email}</value>
+<status status="PASS" start="2026-01-15T17:51:06.457602" elapsed="0.000106"/>
+</return>
+<msg time="2026-01-15T17:51:06.458020" level="INFO">${generated_email} = soaptest1501175106@knatesting.com</msg>
+<var>${generated_email}</var>
+<status status="PASS" start="2026-01-15T17:51:06.451415" elapsed="0.006684"/>
+</kw>
+<kw name="Set Test Variable" owner="BuiltIn">
+<msg time="2026-01-15T17:51:06.459024" level="INFO">${id} = soaptest1501175106@knatesting.com</msg>
+<arg>${id}</arg>
+<arg>${generated_email}</arg>
+<doc>Makes a variable available everywhere within the scope of the current test.</doc>
+<status status="PASS" start="2026-01-15T17:51:06.458374" elapsed="0.000792"/>
+</kw>
+<kw name="Generate Unique Mobile" owner="Registration">
+<kw name="Get Current Date" owner="DateTime">
+<msg time="2026-01-15T17:51:06.460365" level="INFO">${current_date} = 15</msg>
+<var>${current_date}</var>
+<arg>result_format=%d</arg>
+<doc>Returns current local or UTC time with an optional increment.</doc>
+<status status="PASS" start="2026-01-15T17:51:06.459952" elapsed="0.000483"/>
+</kw>
+<kw name="Get Current Date" owner="DateTime">
+<msg time="2026-01-15T17:51:06.461057" level="INFO">${current_time} = 175106</msg>
+<var>${current_time}</var>
+<arg>result_format=%H%M%S</arg>
+<doc>Returns current local or UTC time with an optional increment.</doc>
+<status status="PASS" start="2026-01-15T17:51:06.460659" elapsed="0.000465"/>
+</kw>
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2026-01-15T17:51:06.462055" level="INFO">${mobile} = 6115175106</msg>
+<var>${mobile}</var>
+<arg>61${current_date}${current_time}</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="PASS" start="2026-01-15T17:51:06.461343" elapsed="0.000772"/>
+</kw>
+<kw name="Set Global Variable" owner="BuiltIn">
+<msg time="2026-01-15T17:51:06.462916" level="INFO">${mobile} = 6115175106</msg>
+<arg>${mobile}</arg>
+<doc>Makes a variable available globally in all tests and suites.</doc>
+<status status="PASS" start="2026-01-15T17:51:06.462348" elapsed="0.000659"/>
+</kw>
+<return>
+<value>${mobile}</value>
+<status status="PASS" start="2026-01-15T17:51:06.463114" elapsed="0.000092"/>
+</return>
+<msg time="2026-01-15T17:51:06.463504" level="INFO">${generated_mobile} = 6115175106</msg>
+<var>${generated_mobile}</var>
+<status status="PASS" start="2026-01-15T17:51:06.459502" elapsed="0.004057"/>
+</kw>
+<kw name="Set Test Variable" owner="BuiltIn">
+<msg time="2026-01-15T17:51:06.464325" level="INFO">${mobile} = 6115175106</msg>
+<arg>${mobile}</arg>
+<arg>${generated_mobile}</arg>
+<doc>Makes a variable available everywhere within the scope of the current test.</doc>
+<status status="PASS" start="2026-01-15T17:51:06.463780" elapsed="0.000659"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2026-01-15T17:51:06.465202" level="INFO">Using email: soaptest1501175106@knatesting.com</msg>
+<arg>Using email: ${id}</arg>
+<arg>console=True</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2026-01-15T17:51:06.464674" elapsed="0.000667"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2026-01-15T17:51:06.466147" level="INFO">Using mobile: 6115175106</msg>
+<arg>Using mobile: ${mobile}</arg>
+<arg>console=True</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2026-01-15T17:51:06.465617" elapsed="0.000670"/>
+</kw>
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-01-15T17:51:06.466976" level="INFO">Opening browser 'Chrome' to base url 'https://ngrpstaging.nic.in'.</msg>
+<arg>${URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-01-15T17:51:06.466609" elapsed="23.315199"/>
+</kw>
+<kw name="Set Window Size" owner="SeleniumLibrary">
+<arg>1920</arg>
+<arg>1080</arg>
+<doc>Sets current windows size to given ``width`` and ``height``.</doc>
+<status status="PASS" start="2026-01-15T17:51:29.782120" elapsed="0.026215"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>//input[@name='email']</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-01-15T17:51:29.808662" elapsed="0.253280"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-01-15T17:51:30.062646" level="INFO">Typing text 'upscnic2025@upscnic.in' into text field 'xpath=//input[@name='email']'.</msg>
+<arg>xpath=//input[@name='email']</arg>
+<arg>${USERNAME}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-01-15T17:51:30.062232" elapsed="0.207112"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>//input[@name='mobile']</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-01-15T17:51:30.269799" elapsed="0.041621"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-01-15T17:51:30.312411" level="INFO">Typing text 'nic_2026_upsc@#$' into text field 'xpath=//input[@name='mobile']'.</msg>
+<arg>xpath=//input[@name='mobile']</arg>
+<arg>${PASSWORD}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-01-15T17:51:30.311840" elapsed="0.309036"/>
+</kw>
+<kw name="Scroll And Click" owner="Registration">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${element}</arg>
+<arg>40s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-01-15T17:51:30.622871" elapsed="0.062370"/>
+</kw>
+<kw name="Scroll Element Into View" owner="SeleniumLibrary">
+<arg>${element}</arg>
+<doc>Scrolls the element identified by ``locator`` into view.</doc>
+<status status="PASS" start="2026-01-15T17:51:30.685845" elapsed="0.311658"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-01-15T17:51:31.249569" level="INFO">Slept 250 milliseconds.</msg>
+<arg>0.25s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-01-15T17:51:30.998119" elapsed="0.251805"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-01-15T17:51:31.251516" level="INFO">Clicking element 'xpath=//button[text()='Submit']'.</msg>
+<arg>${element}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-01-15T17:51:31.250617" elapsed="0.216655"/>
+</kw>
+<arg>xpath=//button[text()='Submit']</arg>
+<status status="PASS" start="2026-01-15T17:51:30.621669" elapsed="0.846147"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>//li[normalize-space(text())='Create Account']</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-01-15T17:51:31.468700" elapsed="0.270582"/>
+</kw>
+<kw name="Scroll And Click" owner="Registration">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${element}</arg>
+<arg>40s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-01-15T17:51:31.740189" elapsed="0.023867"/>
+</kw>
+<kw name="Scroll Element Into View" owner="SeleniumLibrary">
+<arg>${element}</arg>
+<doc>Scrolls the element identified by ``locator`` into view.</doc>
+<status status="PASS" start="2026-01-15T17:51:31.764436" elapsed="0.317522"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-01-15T17:51:32.334103" level="INFO">Slept 250 milliseconds.</msg>
+<arg>0.25s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-01-15T17:51:32.082614" elapsed="0.251910"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-01-15T17:51:32.336056" level="INFO">Clicking element '//li[normalize-space(text())='Create Account']'.</msg>
+<arg>${element}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-01-15T17:51:32.335166" elapsed="0.378905"/>
+</kw>
+<arg>//li[normalize-space(text())='Create Account']</arg>
+<status status="PASS" start="2026-01-15T17:51:31.739640" elapsed="0.975198"/>
+</kw>
+<kw name="Scroll Element Into View" owner="SeleniumLibrary">
+<arg>//input[@type='checkbox']</arg>
+<doc>Scrolls the element identified by ``locator`` into view.</doc>
+<status status="PASS" start="2026-01-15T17:51:32.715838" elapsed="0.365422"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>//input[@type='checkbox']</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-01-15T17:51:33.081983" elapsed="0.049152"/>
+</kw>
+<kw name="Scroll And Click" owner="Registration">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${element}</arg>
+<arg>40s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-01-15T17:51:33.133082" elapsed="0.045896"/>
+</kw>
+<kw name="Scroll Element Into View" owner="SeleniumLibrary">
+<arg>${element}</arg>
+<doc>Scrolls the element identified by ``locator`` into view.</doc>
+<status status="PASS" start="2026-01-15T17:51:33.179745" elapsed="0.316278"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-01-15T17:51:33.748120" level="INFO">Slept 250 milliseconds.</msg>
+<arg>0.25s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-01-15T17:51:33.496660" elapsed="0.251852"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-01-15T17:51:33.750000" level="INFO">Clicking element '//input[@type='checkbox']'.</msg>
+<arg>${element}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-01-15T17:51:33.749151" elapsed="0.203744"/>
+</kw>
+<arg>//input[@type='checkbox']</arg>
+<status status="PASS" start="2026-01-15T17:51:33.131882" elapsed="0.821369"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-01-15T17:51:34.955268" level="INFO">Slept 1 second.</msg>
+<arg>1s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-01-15T17:51:33.953754" elapsed="1.001995"/>
+</kw>
+<kw name="Scroll Element Into View" owner="SeleniumLibrary">
+<arg>//input[@type='button']</arg>
+<doc>Scrolls the element identified by ``locator`` into view.</doc>
+<status status="PASS" start="2026-01-15T17:51:34.956416" elapsed="0.315678"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>//input[@type='button']</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-01-15T17:51:35.272438" elapsed="0.022529"/>
+</kw>
+<kw name="Scroll And Click" owner="Registration">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${element}</arg>
+<arg>40s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-01-15T17:51:35.295849" elapsed="0.022180"/>
+</kw>
+<kw name="Scroll Element Into View" owner="SeleniumLibrary">
+<arg>${element}</arg>
+<doc>Scrolls the element identified by ``locator`` into view.</doc>
+<status status="PASS" start="2026-01-15T17:51:35.318308" elapsed="0.293301"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-01-15T17:51:35.863626" level="INFO">Slept 250 milliseconds.</msg>
+<arg>0.25s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-01-15T17:51:35.612213" elapsed="0.251793"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-01-15T17:51:35.865597" level="INFO">Clicking element '//input[@type='button']'.</msg>
+<arg>${element}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-01-15T17:51:35.864693" elapsed="0.340072"/>
+</kw>
+<arg>//input[@type='button']</arg>
+<status status="PASS" start="2026-01-15T17:51:35.295308" elapsed="0.909642"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-01-15T17:51:37.206142" level="INFO">Slept 1 second.</msg>
+<arg>1s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-01-15T17:51:36.205235" elapsed="1.001314"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>//input[@formcontrolname='emailID']</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-01-15T17:51:37.207196" elapsed="0.079006"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-01-15T17:51:37.287825" level="INFO">Typing text 'soaptest1501175106@knatesting.com' into text field '//input[@formcontrolname='emailID']'.</msg>
+<arg>//input[@formcontrolname='emailID']</arg>
+<arg>${id}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-01-15T17:51:37.286900" elapsed="0.419998"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-01-15T17:51:38.209578" level="INFO">Slept 500 milliseconds.</msg>
+<arg>0.5s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-01-15T17:51:37.707732" elapsed="0.502220"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>//input[@formcontrolname='confirmEmailID']</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-01-15T17:51:38.210815" elapsed="0.069842"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-01-15T17:51:38.282588" level="INFO">Typing text 'soaptest1501175106@knatesting.com' into text field '//input[@formcontrolname='confirmEmailID']'.</msg>
+<arg>//input[@formcontrolname='confirmEmailID']</arg>
+<arg>${id}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-01-15T17:51:38.281558" elapsed="0.512051"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-01-15T17:51:58.795074" level="INFO">Slept 20 seconds.</msg>
+<arg>20s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-01-15T17:51:38.793947" elapsed="20.001491"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>//input[@formcontrolname='declaration']</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-01-15T17:51:58.796023" elapsed="0.064735"/>
+</kw>
+<kw name="Scroll And Click" owner="Registration">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${element}</arg>
+<arg>40s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-01-15T17:51:58.862806" elapsed="0.042872"/>
+</kw>
+<kw name="Scroll Element Into View" owner="SeleniumLibrary">
+<arg>${element}</arg>
+<doc>Scrolls the element identified by ``locator`` into view.</doc>
+<status status="PASS" start="2026-01-15T17:51:58.906211" elapsed="0.296640"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-01-15T17:51:59.454608" level="INFO">Slept 250 milliseconds.</msg>
+<arg>0.25s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-01-15T17:51:59.203413" elapsed="0.251507"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-01-15T17:51:59.456220" level="INFO">Clicking element '//input[@formcontrolname='declaration']'.</msg>
+<arg>${element}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-01-15T17:51:59.455487" elapsed="0.196848"/>
+</kw>
+<arg>//input[@formcontrolname='declaration']</arg>
+<status status="PASS" start="2026-01-15T17:51:58.861447" elapsed="0.791368"/>
+</kw>
+<kw name="Opendevtools" owner="devtool">
+<status status="PASS" start="2026-01-15T17:51:59.653398" elapsed="3.223191"/>
+</kw>
+<kw name="Scroll Element Into View" owner="SeleniumLibrary">
+<arg>//button[normalize-space(text())='Get OTP']</arg>
+<doc>Scrolls the element identified by ``locator`` into view.</doc>
+<status status="PASS" start="2026-01-15T17:52:02.877201" elapsed="0.312357"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>//button[normalize-space(text())='Get OTP']</arg>
+<arg>20s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-01-15T17:52:03.190171" elapsed="0.045757"/>
+</kw>
+<kw name="Scroll And Click" owner="Registration">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${element}</arg>
+<arg>40s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-01-15T17:52:03.237938" elapsed="0.043873"/>
+</kw>
+<kw name="Scroll Element Into View" owner="SeleniumLibrary">
+<arg>${element}</arg>
+<doc>Scrolls the element identified by ``locator`` into view.</doc>
+<status status="PASS" start="2026-01-15T17:52:03.282419" elapsed="0.294827"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-01-15T17:52:03.829204" level="INFO">Slept 250 milliseconds.</msg>
+<arg>0.25s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-01-15T17:52:03.577814" elapsed="0.251792"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-01-15T17:52:03.831103" level="INFO">Clicking element '//button[normalize-space(text())='Get OTP']'.</msg>
+<arg>${element}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-01-15T17:52:03.830243" elapsed="0.219545"/>
+</kw>
+<arg>//button[normalize-space(text())='Get OTP']</arg>
+<status status="PASS" start="2026-01-15T17:52:03.236702" elapsed="0.813414"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>//button[normalize-space(text())='OK']</arg>
+<arg>20s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-01-15T17:52:04.050609" elapsed="11.033000"/>
+</kw>
+<kw name="Scroll And Click" owner="Registration">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${element}</arg>
+<arg>40s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-01-15T17:52:15.085691" elapsed="0.024794"/>
+</kw>
+<kw name="Scroll Element Into View" owner="SeleniumLibrary">
+<arg>${element}</arg>
+<doc>Scrolls the element identified by ``locator`` into view.</doc>
+<status status="PASS" start="2026-01-15T17:52:15.110787" elapsed="0.284268"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-01-15T17:52:15.648076" level="INFO">Slept 250 milliseconds.</msg>
+<arg>0.25s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-01-15T17:52:15.395973" elapsed="0.252561"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-01-15T17:52:15.650235" level="INFO">Clicking element '//button[normalize-space(text())='OK']'.</msg>
+<arg>${element}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-01-15T17:52:15.649252" elapsed="0.292522"/>
+</kw>
+<arg>//button[normalize-space(text())='OK']</arg>
+<status status="PASS" start="2026-01-15T17:52:15.084400" elapsed="0.858005"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-01-15T17:52:16.945584" level="INFO">Slept 1 second.</msg>
+<arg>1s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-01-15T17:52:15.943257" elapsed="1.002687"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2026-01-15T17:52:17.490029" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-1670.png"&gt;&lt;img src="selenium-screenshot-1670.png" width="800px"&gt;&lt;/a&gt;</msg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2026-01-15T17:52:16.946707" elapsed="0.543489"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2026-01-15T17:52:18.020793" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-1671.png"&gt;&lt;img src="selenium-screenshot-1671.png" width="800px"&gt;&lt;/a&gt;</msg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2026-01-15T17:52:17.490504" elapsed="0.530558"/>
+</kw>
+<kw name="Switch Window" owner="SeleniumLibrary">
+<msg time="2026-01-15T17:52:18.430565" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-1672.png"&gt;&lt;img src="selenium-screenshot-1672.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2026-01-15T17:52:18.430926" level="FAIL">Window with last index is same as the current window.</msg>
+<arg>NEW</arg>
+<doc>Switches to browser window matching ``locator``.</doc>
+<status status="FAIL" start="2026-01-15T17:52:18.021498" elapsed="0.411379">Window with last index is same as the current window.</status>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<arg>5s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="NOT RUN" start="2026-01-15T17:52:18.433249" elapsed="0.000069"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>((//div[@class='opblock-summary opblock-summary-get'])[1]//button//div)[2]</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="NOT RUN" start="2026-01-15T17:52:18.433563" elapsed="0.000082"/>
+</kw>
+<kw name="Scroll And Click" owner="Registration">
+<arg>((//div[@class='opblock-summary opblock-summary-get'])[1]//button//div)[2]</arg>
+<status status="NOT RUN" start="2026-01-15T17:52:18.433964" elapsed="0.000063"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<arg>1s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="NOT RUN" start="2026-01-15T17:52:18.434209" elapsed="0.000072"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>//button[normalize-space(text())='Try it out']</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="NOT RUN" start="2026-01-15T17:52:18.434546" elapsed="0.000056"/>
+</kw>
+<kw name="Scroll And Click" owner="Registration">
+<arg>//button[normalize-space(text())='Try it out']</arg>
+<status status="NOT RUN" start="2026-01-15T17:52:18.434845" elapsed="0.000083"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<arg>1s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="NOT RUN" start="2026-01-15T17:52:18.435148" elapsed="0.000052"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>//input[@type='text']</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="NOT RUN" start="2026-01-15T17:52:18.435409" elapsed="0.000124"/>
+</kw>
+<kw name="Scroll And Click" owner="Registration">
+<arg>//input[@type='text']</arg>
+<status status="NOT RUN" start="2026-01-15T17:52:18.435862" elapsed="0.000060"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<arg>1s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="NOT RUN" start="2026-01-15T17:52:18.436093" elapsed="0.000059"/>
+</kw>
+<kw name="Scroll Element Into View" owner="SeleniumLibrary">
+<arg>//button[normalize-space(text())='Execute']</arg>
+<doc>Scrolls the element identified by ``locator`` into view.</doc>
+<status status="NOT RUN" start="2026-01-15T17:52:18.436413" elapsed="0.000070"/>
+</kw>
+<kw name="Scroll And Click" owner="Registration">
+<arg>//button[normalize-space(text())='Execute']</arg>
+<status status="NOT RUN" start="2026-01-15T17:52:18.436753" elapsed="0.000060"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<arg>0.5s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="NOT RUN" start="2026-01-15T17:52:18.437048" elapsed="0.000077"/>
+</kw>
+<status status="FAIL" start="2026-01-15T17:51:06.450759" elapsed="71.986635">Window with last index is same as the current window.</status>
+</kw>
+<kw name="Extract and Store OTP" owner="Registration">
+<status status="NOT RUN" start="2026-01-15T17:52:18.437957" elapsed="0.000075"/>
+</kw>
+<kw name="Mobile Number" owner="Registration">
+<status status="NOT RUN" start="2026-01-15T17:52:18.439101" elapsed="0.000115"/>
+</kw>
+<kw name="Password" owner="Registration">
+<status status="NOT RUN" start="2026-01-15T17:52:18.439727" elapsed="0.000086"/>
+</kw>
+<kw name="Test Teardown" owner="Registration">
+<status status="NOT RUN" start="2026-01-15T17:52:18.440165" elapsed="0.000078"/>
+</kw>
+<status status="FAIL" start="2026-01-15T17:51:06.449300" elapsed="71.991327">Window with last index is same as the current window.</status>
+</test>
+<status status="FAIL" start="2026-01-15T17:51:05.938496" elapsed="72.503045"/>
+</suite>
+<statistics>
+<total>
+<stat pass="0" fail="1" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="01 Bulk Acc Registration" id="s1" pass="0" fail="1" skip="0">01 Bulk Acc Registration</stat>
+</suite>
+</statistics>
+<errors>
+<msg time="2026-01-15T17:51:06.447852" level="ERROR">Error in file '/home/Phoenix/Downloads/singleFlow/resourcesForDataDrivenTesting/files4Upload/Registration.resource' on line 10: Importing library '/home/Phoenix/Downloads/singleFlow/resourcesForDataDrivenTesting/files4Upload/har_helper.py' failed: ModuleNotFoundError: No module named 'blinker._saferef'
+Traceback (most recent call last):
+  File "/home/Phoenix/Downloads/singleFlow/resourcesForDataDrivenTesting/files4Upload/har_helper.py", line 7, in &lt;module&gt;
+    from seleniumwire import webdriver
+  File "/home/Phoenix/venv/lib/python3.12/site-packages/seleniumwire/webdriver.py", line 28, in &lt;module&gt;
+    from seleniumwire import backend, utils
+  File "/home/Phoenix/venv/lib/python3.12/site-packages/seleniumwire/backend.py", line 4, in &lt;module&gt;
+    from seleniumwire.server import MitmProxy
+  File "/home/Phoenix/venv/lib/python3.12/site-packages/seleniumwire/server.py", line 5, in &lt;module&gt;
+    from seleniumwire.handler import InterceptRequestHandler
+  File "/home/Phoenix/venv/lib/python3.12/site-packages/seleniumwire/handler.py", line 5, in &lt;module&gt;
+    from seleniumwire import har
+  File "/home/Phoenix/venv/lib/python3.12/site-packages/seleniumwire/har.py", line 11, in &lt;module&gt;
+    from seleniumwire.thirdparty.mitmproxy import connections
+  File "/home/Phoenix/venv/lib/python3.12/site-packages/seleniumwire/thirdparty/mitmproxy/connections.py", line 10, in &lt;module&gt;
+    from seleniumwire.thirdparty.mitmproxy.net import tls, tcp
+  File "/home/Phoenix/venv/lib/python3.12/site-packages/seleniumwire/thirdparty/mitmproxy/net/tls.py", line 15, in &lt;module&gt;
+    import seleniumwire.thirdparty.mitmproxy.options
+  File "/home/Phoenix/venv/lib/python3.12/site-packages/seleniumwire/thirdparty/mitmproxy/options.py", line 5, in &lt;module&gt;
+    from seleniumwire.thirdparty.mitmproxy import optmanager
+  File "/home/Phoenix/venv/lib/python3.12/site-packages/seleniumwire/thirdparty/mitmproxy/optmanager.py", line 9, in &lt;module&gt;
+    import blinker._saferef
+PYTHONPATH:
+  /home/Phoenix/Downloads/singleFlow/resourcesForDataDrivenTesting/files4Upload
+  /home/Phoenix/venv/bin
+  /usr/lib/python312.zip
+  /usr/lib/python3.12
+  /usr/lib/python3.12/lib-dynload
+  /home/Phoenix/venv/lib/python3.12/site-packages
+  /home/Phoenix/venv/lib/python3.12/site-packages/setuptools/_vendor</msg>
+</errors>
+</robot>

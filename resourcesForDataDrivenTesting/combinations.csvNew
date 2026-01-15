@@ -1,0 +1,6 @@
+sNo,Gender,MaxRelaxedAge,Category,Sub-Category,Disability,Nationality,DegreeName,Position,Fee
+1,M,33,Unreserved,Defence Services Personnel (Disabled),No,Indian,Civil Engineering,Central Engineering Service,1
+2,M,33,Unreserved,Defence Services Personnel (Disabled),No,Nepal,Electronics And Telecommunication Engineering,Indian Radio Regulatory Service,1
+3,M,30,Unreserved,None,No,Indian,Civil Engineering,Central Engineering Service,1
+4,F,33,Unreserved,Defence Services Personnel (Disabled),No,Indian,Civil Engineering,Central Engineering Service,0
+5,T,38,OBC(NCL),Dept candidate,No,Nepal,Electrical Engineering,Indian Naval Material Management Service (Electrical Posts),0
